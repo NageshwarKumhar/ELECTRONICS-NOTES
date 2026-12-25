@@ -1,11 +1,11 @@
 # simple and heard many times.
  - Opposite attracts. And likes repels.
 
- ![Charge-interaction](../images/charge-interaction.png)
+ ![Charge-interaction](../../images/charge-interaction.png)
 
 # Famous experiment to do right now.
   - Comb paper experiment
-  ![comb-paper-experiment](../images/comb-paper-experiment.png)
+  ![comb-paper-experiment](../../images/comb-paper-experiment.png)
 ## Materials
 - Plastic comb
 - Dry hair
@@ -20,7 +20,7 @@
 # How can you know the charge without knowing atomic structure?
 
  - Method A: Electroscope
-    ![Electrosocpe](../images/electroscope.png)
+    ![Electrosocpe](../../images/electroscope.png)
 
    - Charge an electroscope with a known positive charge. Bring the comb near its metal terminal without touching it.
       - Leaf divergence increases: consistent with a positive test charge.
