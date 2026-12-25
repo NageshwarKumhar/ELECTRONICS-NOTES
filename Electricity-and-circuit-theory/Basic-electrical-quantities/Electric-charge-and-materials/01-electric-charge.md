@@ -16,7 +16,7 @@
    - All ordinary matter - such as air, water, metals, and electronic components is made of atoms.
 
    - Atoms contains three main subatomic particles
-   ![Structure of an atom](../images/atom.png)
+   ![Structure of an atom](../../images/atom.png)
      1. Proton
       - Charge: Positive (+)
       - Location: Nucleus
