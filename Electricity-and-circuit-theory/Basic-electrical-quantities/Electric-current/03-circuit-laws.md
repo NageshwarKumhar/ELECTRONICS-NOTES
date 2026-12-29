@@ -50,8 +50,8 @@ $$
 
 | Componenet | Direction you travel | Sign
 | --- | --- | --- |
-| Resistor | Same direction as current | $-\text{IR}$ |
-| Resistor | Opposite direction as current | $+\text{IR}$ |
+| Resistor | Same direction as current | $-\text{ IR}$ |
+| Resistor | Opposite direction as current | $+\text{ IR}$ |
 | Battery | - to + | $+\mathcal{E}$ |
 | Battery | + to - | $-\mathcal{E}$ |
 | Inductor | Across it | Depends on its voltage polarity |
