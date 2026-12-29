@@ -6,6 +6,7 @@
 - SI unit: Ohm ($\Omega$)
 
 - **Formula:** 
+
 $$ 
 R = \frac{V}{I}
 $$
@@ -16,6 +17,7 @@ $$
 - Symbol: $\rho$ (rho)
 - SI unit: ohm-metre ($\Omega \cdot m$).
 - **Formula:** 
+
 $$
 \rho = \frac{RA}{L}
 $$
