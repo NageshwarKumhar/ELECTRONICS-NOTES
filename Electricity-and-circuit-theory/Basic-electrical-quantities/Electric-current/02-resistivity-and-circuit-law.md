@@ -1,7 +1,7 @@
 # Resistance
 - Resistance is the property of a material that opposes the flow of electric current through it.
 
-- Symbol: $\R$
+- Symbol: 
 
 - SI unit: Ohm ($\Omega$)
 
@@ -10,6 +10,9 @@
 # Resistivity
 - Resistivity is a property of a material that tells us how strongly it opposes the flow of electric current.
 
-- Symbol: $\Rho$ (rho)
+- Symbol: $\rho$ (rho)
 - SI unit: ohm-metre ($\Omega \cdot m$).
-- Formula: $$ R = \frac{V}{I} $$
+- Formula: 
+$$
+R = \frac{V}{I}
+$$
