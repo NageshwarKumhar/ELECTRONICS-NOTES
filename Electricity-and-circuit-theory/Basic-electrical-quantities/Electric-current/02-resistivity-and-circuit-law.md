@@ -107,6 +107,7 @@ $$
 $$
 
 Since $\text{E} = \text{VIt} \colon$
+
 $$
 \text{P} = \text{VI}
 $$
@@ -138,11 +139,11 @@ When the circuit is closed, the cell drives current through the external circuit
 - The formula is:
 
 $$
- \epsilon = \frac{W}{Q}
+ \mathcal{E} = \frac{W}{Q}
 $$
 
 Where:
-- $\epsilon$ = EMF of the cell (volts)
+- $\mathcal{E}$ = EMF of the cell (volts)
 - \(W\) = Energy supplied by the cell (joules)
 - \(Q\) = Charge (coulombs)
 
@@ -166,19 +167,19 @@ Think of a cell as having two parts:
 - The terminal voltage while the cell supplies current is:
 
 $$
- V = \epsilon - Ir
+ V = \mathcal{E} - Ir
 $$
 
 Where:
 - \(V\) = Terminal voltage (V)
-- \($\epsilon$\) = EMF (V)
+- \($\mathcal{E}$\) = EMF (V)
 - \(I\) = Current (A)
 - \(r\) = Internal resistance \($\Omega$\)
 
 The current in a circuit with external resistance \(R\) is:
 
 $$
-\text{I} = \frac{\epsilon}{R + r} 
+\text{I} = \frac{\mathcal{E}}{R + r} 
 $$
 
 These formulas assume the cell is supplying current and its EMF and internal resistance are approximately constant
@@ -186,6 +187,22 @@ These formulas assume the cell is supplying current and its EMF and internal res
 | Property | EMF | Terminal voltage  | Internal resistance |
 |--- | --- | --- | --- |
 | Meaning | Energy supplied per unit charge | Voltage across cell terminals | Opposition to current inside the cell |
-| Symbol | $\epsilon$ | V | r |
+| Symbol | $\mathcal{E}$ | V | r |
 | Unit | Volt (V) | Volt (V) | Ohm \($\Omega$\)| 
 | Ideal measurement | Open circuit | Across terminals | Determined from circuit measurements |  
+
+# Cells in series and parallel
+
+The key idea is that connecting cells differently changes the total EMF and internal resistance of the battery.
+
+## 1. Cells connected in series
+Cells are connected in series when the positive terminal of one cell is connected to the negative terminal of the next cell.
+
+![cell-in-series](../../images/cell-in-series.png)
+
+- For \(n\) identical cells, each having EMF \(\mathcal{E}\) and internal resistance \(r\)
+
+$$
+\mathcal{E}_{\text{total}} = n\mathcal{E}
+$$
+
