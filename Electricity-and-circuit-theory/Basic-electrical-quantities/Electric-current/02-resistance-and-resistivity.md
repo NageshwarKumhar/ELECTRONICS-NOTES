@@ -206,7 +206,7 @@ $$
 \mathcal{E}_{\text{total}} = n\mathcal{E}
 $$
 
-For $n$ identical cells connected in series:
+For $n$ identical cells connected in series, the equivalent internal resistance is::
 
 $$
 r_{\text{eq}} = r+r+r+\cdots+r
