@@ -200,9 +200,56 @@ Cells are connected in series when the positive terminal of one cell is connecte
 
 ![cell-in-series](../../images/cell-in-series.png)
 
-- For \(n\) identical cells, each having EMF \(\mathcal{E}\) and internal resistance \(r\)
+- For \(n\) identical cells, each having EMF \($\mathcal{E}$\) and internal resistance \(r\)
 
 $$
 \mathcal{E}_{\text{total}} = n\mathcal{E}
 $$
 
+For $n$ identical cells connected in series:
+
+$$
+r_{\text{eq}} = r+r+r+\cdots+r
+$$
+
+Therefore,
+
+$$
+\boxed{r_{\text{eq}}=nr}
+$$
+
+## 2. Cells connected in parallel
+
+Cells are connected in parallel when all positive terminals are connected together and all negative terminals are connected together.
+
+![cell-in-parallel](../../images/cell-in-parallel.png)
+
+For \(n\) identical cells, each having EMF \(\mathcal{E}\) and internal resistance \(r\):
+
+$$
+\mathcal{E}_{\text{total}}=\mathcal{E}
+$$
+
+
+$$
+r_{\text{total}}=\frac{r}{n}
+$$
+
+The current through an external resistance \(R\) is:
+
+$$
+I=\frac{\mathcal{E}}{R+\frac{r}{n}}
+$$
+
+for \(n\) identical cells connected in parallel, the equivalent internal resistance is:
+
+$$
+\frac{1}{r_{\text{eq}}}
+= \frac{1}{r}+\frac{1}{r}+\cdots+\frac{1}{r}
+$$
+
+Since there are \(n\) identical cells:
+
+$$
+r_{\text{eq}}=\frac{r}{n}
+$$
