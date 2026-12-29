@@ -47,10 +47,10 @@ $$
 $$
 
 Where:
-- $\rho_T$ = Resistivity at temperature \(T\)
-- $\rho_0$ = Resistivity at reference temperature \(T_0\)
+- $\rho_T$ = Resistivity at temperature $\text{T}$
+- $\rho_0$ = Resistivity at reference temperature $T_\text{0}$
 - $\alpha$ = Temperature coefficient of resistivity
-- \(T - T_0\) = Change in temperature
+- $\text{T}$ - $T_\text{0}$ = Change in temperature
 
 
 **Important for exams**: Metals usually have a positive temperature coefficient of resistivity, while semiconductors generally have a negative temperature coefficient.
