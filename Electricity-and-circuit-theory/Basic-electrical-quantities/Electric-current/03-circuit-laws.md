@@ -55,3 +55,38 @@ $$
 | Battery | - to + | $+\mathcal{E}$ |
 | Battery | + to - | $-\mathcal{E}$ |
 | Inductor | Across it | Depends on its voltage polarity |
+
+
+# Wheatstone bridge?
+- A Wheatstone bridge is an electrical circuit arranged as two parallel resistor branches (a diamond network) that measures an unknown resistance by balancing the legs until a galvanometer across the middle reads zero.
+
+- It consists of four resistors arranged in a diamond shape, a battery connected across one pair of opposite corners, and a galvanometer connected across the other pair.
+
+- Invented by Samuel Hunter Christie in 1833 and popularized by Sir Charles Wheatstone in 1843, it works as a null-balance detector that stays accurate even if supply voltage drifts.
+
+![wheatstone-bridge](../../images/wheatstone-bridge.png)
+
+- $R_\text{1},R_\text{2},R_\text{3}$: known resistances.
+- $R_\text{x}$: unknown resistance.
+- $\text{G}$: galvanometer, which detects small currernts.
+- Battery: provides the potential difference.
+
+A bridge is balanced when the two points connected to the galvanometer have the same electric potential.
+
+Therefore,
+
+$$
+V_\text{B}=V_\text{D}
+$$
+
+And the galvanometer current is zero:
+
+$$
+\boxed{I_G=0}
+$$
+
+That means no current flows through the middle branch. The four resistors still carry current in their respective outer branches.
+
+$$
+\frac{R_{2}}{R_{1}}=\frac{R_{x}}{R_{3}}\implies R_{x}=R_{3}\frac{R_{2}}{R_{1}}
+$$
