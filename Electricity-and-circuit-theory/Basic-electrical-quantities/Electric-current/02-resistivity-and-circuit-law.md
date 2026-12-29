@@ -177,8 +177,9 @@ Where:
 The current in a circuit with external resistance \(R\) is:
 
 $$
-I = \frac{\epsilon}{R + r} 
+\text{I} = \frac{\epsilon}{R + r} 
 $$
+
 These formulas assume the cell is supplying current and its EMF and internal resistance are approximately constant
 
 | Property | EMF | Terminal voltage  | Internal resistance |
