@@ -136,6 +136,7 @@ When the circuit is closed, the cell drives current through the external circuit
 - Despite its name, EMF is not actually a force. It is measured in volts (V).
 
 - The formula is:
+
 $$
  \epsilon = \frac{W}{Q}
 $$
