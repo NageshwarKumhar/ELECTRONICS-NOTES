@@ -10,7 +10,7 @@
 # Resistivity
 - Resistivity is a property of a material that tells us how strongly it opposes the flow of electric current.
 
-- Symbol: \(\rho\) (rho)
+- Symbol: $\rho$ (rho)
 - SI unit: ohm-metre \((\Omega\cdot m)\)
 - Formula: \[
 \rho=\frac{RA}{L}
