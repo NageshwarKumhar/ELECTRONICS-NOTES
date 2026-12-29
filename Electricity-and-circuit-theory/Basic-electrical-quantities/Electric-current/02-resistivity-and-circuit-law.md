@@ -21,3 +21,5 @@ $$
 $$
 \rho = \frac{RA}{L}
 $$
+
+Where: \(R\) = resistance, \(A\) = cross-sectional area, and \(L\) = length of the conductor
